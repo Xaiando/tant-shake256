@@ -1,0 +1,106 @@
+{
+  "system": "Windows",
+  "arch": "AMD64",
+  "python": "3.12.10",
+  "ssl_version": "OpenSSL 3.0.16 11 Feb 2025",
+  "shake_provider": "_hashlib",
+  "warmup_batches": 1,
+  "measured_batches": 7,
+  "chunk_bytes": 4096,
+  "output_bytes": 64,
+  "measurements": [
+    {
+      "input_bytes": 64,
+      "calls_per_batch": 20000,
+      "chunks": 1,
+      "one_shot": {
+        "batch_ns": [
+          13785600,
+          13835800,
+          13832500,
+          13885400,
+          13785600,
+          13926100,
+          13945500
+        ],
+        "median_us_per_call": 0.692,
+        "mib_per_s": 88.23
+      },
+      "chunked": {
+        "batch_ns": [
+          15159400,
+          15246900,
+          15485600,
+          15476200,
+          15273700,
+          15307500,
+          15288900
+        ],
+        "median_us_per_call": 0.764,
+        "mib_per_s": 79.84
+      }
+    },
+    {
+      "input_bytes": 4096,
+      "calls_per_batch": 2048,
+      "chunks": 1,
+      "one_shot": {
+        "batch_ns": [
+          15098800,
+          14801500,
+          14849300,
+          16073700,
+          15139200,
+          14797700,
+          15197200
+        ],
+        "median_us_per_call": 7.372,
+        "mib_per_s": 529.84
+      },
+      "chunked": {
+        "batch_ns": [
+          16846800,
+          17098300,
+          17185300,
+          17073200,
+          17029100,
+          16908100,
+          16849300
+        ],
+        "median_us_per_call": 8.315,
+        "mib_per_s": 469.78
+      }
+    },
+    {
+      "input_bytes": 1048576,
+      "calls_per_batch": 8,
+      "chunks": 256,
+      "one_shot": {
+        "batch_ns": [
+          13629700,
+          13540800,
+          13574100,
+          13723500,
+          13332600,
+          13380100,
+          13489300
+        ],
+        "median_us_per_call": 1692.6,
+        "mib_per_s": 590.81
+      },
+      "chunked": {
+        "batch_ns": [
+          14481100,
+          13583600,
+          13645100,
+          13655900,
+          13661400,
+          13605600,
+          14001300
+        ],
+        "median_us_per_call": 1706.987,
+        "mib_per_s": 585.83
+      }
+    }
+  ]
+}

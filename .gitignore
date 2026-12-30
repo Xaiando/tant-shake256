@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.zip
+*.olean*
+*.ilean
+*.ndjson
+.lake/

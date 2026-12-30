@@ -1,0 +1,18 @@
+{
+  "result": "pass",
+  "system": "Linux",
+  "arch": "x86_64",
+  "python": "3.12.3",
+  "ssl_version": "OpenSSL 3.0.13 30 Jan 2024",
+  "shake_provider": "_hashlib",
+  "archive_sha256": "debfebc3157b3ceea002b84ca38476420389a3bf7e97dc5f53ea4689a16de4c7",
+  "suites": {
+    "ShortMsg": 273,
+    "LongMsg": 100,
+    "VariableOut": 1246
+  },
+  "nist_cases": 1619,
+  "full_64_bytes": 936,
+  "shorter_prefix": 683,
+  "stream_equivalence": 1619
+}

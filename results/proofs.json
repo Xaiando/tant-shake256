@@ -1,0 +1,75 @@
+{
+  "scope": "Abstract stream interface only",
+  "lean": "Lean (version 4.37.0, x86_64-w64-windows-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)",
+  "source_sha256": "7a4e3739765e88e8b4c155012e9c48c480f98753ccc8d145dcf95f6de6ea99dc",
+  "axioms": {
+    "TantSHAKE.readLength": [],
+    "TantSHAKE.recordLength": [],
+    "TantSHAKE.absorbEq": [],
+    "TantSHAKE.chunkedEq": [],
+    "TantSHAKE.takeRead": [],
+    "TantSHAKE.commonPrefix": []
+  },
+  "export_info": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "8ace68f13a4e75a6379035dc8cb6366221ca8c1d",
+      "version": "4.37.0"
+    }
+  },
+  "export_sha256": "991da340c06b18e9d5f1333e6a831c9cd9456ba94372a5ec71fbc0de501f7727",
+  "replays": [
+    {
+      "command": [
+        "nanoda_bin",
+        "nanoda.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "leanchecker",
+        "--from-export",
+        "model.ndjson"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "leanchecker-paranoid",
+        "--from-export",
+        "model.ndjson"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "lean4lean",
+        "--import",
+        "model.ndjson"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "con-ron",
+        "model.ndjson"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "con-leche",
+        "model.ndjson"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "result": "pass"
+}
